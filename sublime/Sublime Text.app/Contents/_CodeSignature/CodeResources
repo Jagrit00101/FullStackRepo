@@ -1,0 +1,866 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>files</key>
+	<dict>
+		<key>Resources/Document.icns</key>
+		<data>
+		NgyW6j2y+kJFi7GYT2On+yrtpKY=
+		</data>
+		<key>Resources/Sublime Text.icns</key>
+		<data>
+		UCBR1UHR3b3zbviKtfcYYLP2wd0=
+		</data>
+	</dict>
+	<key>files2</key>
+	<dict>
+		<key>MacOS/Lib/python3.14.zip</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5e89cnhfmaO7NLYT2H7ksrJELRU=
+			</data>
+			<key>requirement</key>
+			<string>identifier python3 and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python3.3.zip</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			blba4ZqAaSg/FLwh0N7BKydr9Pg=
+			</data>
+			<key>requirement</key>
+			<string>identifier python3 and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python3/certifi/LICENSE</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xVOcAFFIwrI1OeBQv9DF6w4inwI=
+			</data>
+			<key>requirement</key>
+			<string>identifier LICENSE and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python3/certifi/__init__.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			bHXrd0t0zGouHP/neOc89SAC7Tw=
+			</data>
+			<key>requirement</key>
+			<string>identifier "__init__" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python3/certifi/__main__.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			FJDkogGF+yHcmL2jE7PMVwAw9Ik=
+			</data>
+			<key>requirement</key>
+			<string>identifier "__main__" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python3/certifi/cacert.pem</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OUl5AgSeQgh+TpH1cetpKQWPTNc=
+			</data>
+			<key>requirement</key>
+			<string>identifier cacert and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python3/certifi/core.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xapVd5Nchjh3m3vVwavm11a7CNo=
+			</data>
+			<key>requirement</key>
+			<string>identifier core and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python3/certifi/py.typed</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			eblInmK60KYsk7lXPOG0o1V03cw=
+			</data>
+			<key>requirement</key>
+			<string>identifier py and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python314/imp.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			FokMICiumXjk4K6EiCGEI7uMHto=
+			</data>
+			<key>requirement</key>
+			<string>identifier imp and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python314/sublime.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zKreLaaadPqfTFo+qoxwq/uqdwU=
+			</data>
+			<key>requirement</key>
+			<string>identifier sublime and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python314/sublime_plugin.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			GRV0SYOei5Zz49Dh0BognhMTCXc=
+			</data>
+			<key>requirement</key>
+			<string>identifier "sublime_plugin" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python314/sublime_types.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			xc+bv0WGcnD+Ki1hNfnQj2kJDHw=
+			</data>
+			<key>requirement</key>
+			<string>identifier "sublime_types" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python33/sublime.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sZFjqVPsLOnS15I/LZfjZLzar+M=
+			</data>
+			<key>requirement</key>
+			<string>identifier sublime and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Lib/python33/sublime_plugin.py</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2BKg/KO9WobQyPPkWh6Z3S//ecI=
+			</data>
+			<key>requirement</key>
+			<string>identifier "sublime_plugin" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/ASP.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ZRNfu0XKT3eT7OyFRu6ITQHPqd8=
+			</data>
+			<key>requirement</key>
+			<string>identifier ASP and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/ActionScript.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			iqz2g6Xh24TRdXHrHlBRFuWTdqo=
+			</data>
+			<key>requirement</key>
+			<string>identifier ActionScript and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/AppleScript.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			l8U5XlwJJCKkdqILRqVzRSzNcEo=
+			</data>
+			<key>requirement</key>
+			<string>identifier AppleScript and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Batch File.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			eMjyL0QMKA6E/8hxUFWmN9Xi71I=
+			</data>
+			<key>requirement</key>
+			<string>identifier "Batch File" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Binary.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			4mATy0e58kLSJhvQR5y+iHr/9mY=
+			</data>
+			<key>requirement</key>
+			<string>identifier Binary and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/C#.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			znPCDE6SXlAfZToU/Eq90XM1p9g=
+			</data>
+			<key>requirement</key>
+			<string>identifier "C#" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/C++.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			wirwH/O3a6p2Z/ug1ogmI2/QzZU=
+			</data>
+			<key>requirement</key>
+			<string>identifier "C++" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/CSS.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			9P3OOu2DbXS+9xsbooWgNlzJnzg=
+			</data>
+			<key>requirement</key>
+			<string>identifier CSS and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Clojure.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			eghtA4mQGBWZZenkzplWcc99vVw=
+			</data>
+			<key>requirement</key>
+			<string>identifier Clojure and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Color Scheme - Default.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			mB9vgg4cd9noxKuHiB1O2jRzUWk=
+			</data>
+			<key>requirement</key>
+			<string>identifier "Color Scheme - Default" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Color Scheme - Legacy.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PzoVgIiOB52eTmMp2capfQXGiHc=
+			</data>
+			<key>requirement</key>
+			<string>identifier "Color Scheme - Legacy" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/D.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+20cmfM/liAYPdq1xh8KkmJplUQ=
+			</data>
+			<key>requirement</key>
+			<string>identifier D and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Default.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+Ry1otqcfgrdqCwezzhhcBgF+uo=
+			</data>
+			<key>requirement</key>
+			<string>identifier Default and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Diff.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			3rs/klO5W0+VmCYA2Vo67BLrhsM=
+			</data>
+			<key>requirement</key>
+			<string>identifier Diff and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Erlang.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+304jONhdARZUPIHflPsRGTPslI=
+			</data>
+			<key>requirement</key>
+			<string>identifier Erlang and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Git Formats.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			sAUyhFSg4JHrO0sfMDxzPFwXCjs=
+			</data>
+			<key>requirement</key>
+			<string>identifier "Git Formats" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Go.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			DsBB6xWVLCD0dBWvV8CqxC2SvgY=
+			</data>
+			<key>requirement</key>
+			<string>identifier Go and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Graphviz.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Icxnz/r51azPaWTUr2sSCN00HUk=
+			</data>
+			<key>requirement</key>
+			<string>identifier Graphviz and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Groovy.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			qKZcozttsfjiOhigldv55Ri/aco=
+			</data>
+			<key>requirement</key>
+			<string>identifier Groovy and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/HTML.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Iy4SGufgsEAox6R7S7dXJKEctPQ=
+			</data>
+			<key>requirement</key>
+			<string>identifier HTML and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Haskell.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			HyjrrOz9QOYnexkNTylO3yQJJ7g=
+			</data>
+			<key>requirement</key>
+			<string>identifier Haskell and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/JSON.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			bDDeh22llMfhsfuNzz7sBgSXjlk=
+			</data>
+			<key>requirement</key>
+			<string>identifier JSON and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Java.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			uAejM40+dtKlX9bqByUAoYOse6A=
+			</data>
+			<key>requirement</key>
+			<string>identifier Java and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/JavaScript.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			JkyIxaTxthih1cXcEne32oIwcQU=
+			</data>
+			<key>requirement</key>
+			<string>identifier JavaScript and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/LaTeX.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OhqjHcEwEQGAWS+51VbT2+32E4s=
+			</data>
+			<key>requirement</key>
+			<string>identifier LaTeX and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Language - English.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			jku9ejq8zFv/uI6VKkj7dYAlmME=
+			</data>
+			<key>requirement</key>
+			<string>identifier "Language - English" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Lisp.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			UvZgO+7FWVgEZQYC3rCnnY6l66Y=
+			</data>
+			<key>requirement</key>
+			<string>identifier Lisp and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Lua.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			BD7Hl20SX6nBPM0v3pfZzYqPgLQ=
+			</data>
+			<key>requirement</key>
+			<string>identifier Lua and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Makefile.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			RH2/c2rAj29hFYzEyr5qb5nzLqQ=
+			</data>
+			<key>requirement</key>
+			<string>identifier Makefile and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Markdown.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aoCzXcirRhqSUH3Zlr1Ot43+OVE=
+			</data>
+			<key>requirement</key>
+			<string>identifier Markdown and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Matlab.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Tmf5TxzA5hrVR0o4nPrl4GB7iYY=
+			</data>
+			<key>requirement</key>
+			<string>identifier Matlab and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/OCaml.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			O12DZbAka61XAK95X3UoHfrrrCA=
+			</data>
+			<key>requirement</key>
+			<string>identifier OCaml and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Objective-C.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			MbtYuV3/z/cl8bkJNzBVZvtF/H0=
+			</data>
+			<key>requirement</key>
+			<string>identifier "Objective-C" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/PHP.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			kiUh8fgG5oEqxkP5611Hhrep44w=
+			</data>
+			<key>requirement</key>
+			<string>identifier PHP and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Pascal.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			hTpOX2gFb+bHcq2pJ7XuDP/JzyQ=
+			</data>
+			<key>requirement</key>
+			<string>identifier Pascal and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Perl.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			7E9wSQuIurKVE+vRKk6Bz2gUjYM=
+			</data>
+			<key>requirement</key>
+			<string>identifier Perl and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Python.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			1ywnQsD/5Y75u5lFB0dJ3sYEDIM=
+			</data>
+			<key>requirement</key>
+			<string>identifier Python and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/R.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			IYRTeEm/e/BVme5W8yOPl9eZH3E=
+			</data>
+			<key>requirement</key>
+			<string>identifier R and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Rails.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			IlqqFgurzLKO64In89S85emK/YY=
+			</data>
+			<key>requirement</key>
+			<string>identifier Rails and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Regular Expressions.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			me5uRm9BQ0BEpJqw2RoUrBmBamQ=
+			</data>
+			<key>requirement</key>
+			<string>identifier "Regular Expressions" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/RestructuredText.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			G6JDrdE0ZGm0y3GgGlUs/sI8QTk=
+			</data>
+			<key>requirement</key>
+			<string>identifier RestructuredText and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Ruby.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			NgnmckT519lTnsZOaXQOCBjSZOE=
+			</data>
+			<key>requirement</key>
+			<string>identifier Ruby and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Rust.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			ZUFzu35Ws0ACV+bi9bzh05UiW2A=
+			</data>
+			<key>requirement</key>
+			<string>identifier Rust and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/SQL.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			LojWcgoUyfFskpTv/h/ur9Vse/8=
+			</data>
+			<key>requirement</key>
+			<string>identifier SQL and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Scala.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			5vMZzMM/fS0sSlJ1+iM7B9l8xKI=
+			</data>
+			<key>requirement</key>
+			<string>identifier Scala and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/ShellScript.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			euY+C0sZ+Zlvg24OdwHvVD0MS1I=
+			</data>
+			<key>requirement</key>
+			<string>identifier ShellScript and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/TCL.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			gCNhrV6uwbTkq9n1KMu+GToaEPA=
+			</data>
+			<key>requirement</key>
+			<string>identifier TCL and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/TOML.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			y5+CCslMIo7eVar1mQRiivnJvVo=
+			</data>
+			<key>requirement</key>
+			<string>identifier TOML and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Text.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			glYnEZz/Fvr22RvYoZ1FDADD4x4=
+			</data>
+			<key>requirement</key>
+			<string>identifier Text and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Textile.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			+Lyi5ZQdTyUyzmyZm4NRVPLJVbE=
+			</data>
+			<key>requirement</key>
+			<string>identifier Textile and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Theme - Default.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Kwfp6BJLuxPgj5dDkVs+mFPAx/E=
+			</data>
+			<key>requirement</key>
+			<string>identifier "Theme - Default" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/Vintage.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			cBSVRFZlqUmKR/OVQiIsM0iinPI=
+			</data>
+			<key>requirement</key>
+			<string>identifier Vintage and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/XML.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			Zoo6xyCRIXRWpzUw4WP/0lLmd8o=
+			</data>
+			<key>requirement</key>
+			<string>identifier XML and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/Packages/YAML.sublime-package</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			K0QTqgu2RANKWRoS12VfitrGUwE=
+			</data>
+			<key>requirement</key>
+			<string>identifier YAML and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/attribution.txt</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			qFrKxmqlS9XWQnHo4jcv5oYZpiA=
+			</data>
+			<key>requirement</key>
+			<string>identifier attribution and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/changelog.txt</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lnrUNczLgJ57RXkeMR9aMHy3Scs=
+			</data>
+			<key>requirement</key>
+			<string>identifier changelog and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/crash_handler</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2eO4+27cGsMBlqlS3jo5xmm8QWc=
+			</data>
+			<key>requirement</key>
+			<string>identifier "crash_handler" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/libcrypto.1.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			zKYjI/GbAhZYRPcWauQt8Y/+51s=
+			</data>
+			<key>requirement</key>
+			<string>identifier "libcrypto.1" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/libcrypto.3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			0YQTp5KNh3dGwz4Eyn7YEDx3Iow=
+			</data>
+			<key>requirement</key>
+			<string>identifier "libcrypto.3" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/libpython3.14.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			WDGtDvmLOCqAooFOEt4Me2l3U5w=
+			</data>
+			<key>requirement</key>
+			<string>identifier libpython3 and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/libsqlite3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			yBSa7CZ3lqceMLp5CGvjn0ppw6g=
+			</data>
+			<key>requirement</key>
+			<string>identifier libsqlite3 and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/libssl.1.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			kFFlDgYH+acnaiKnptTq9TivcP8=
+			</data>
+			<key>requirement</key>
+			<string>identifier "libssl.1" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/libssl.3.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			bmJ8t+eJMhpG95w+MztM0SJ6Kiw=
+			</data>
+			<key>requirement</key>
+			<string>identifier "libssl.3" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/plugin_host-3.14</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dVAbayvu21QecC5b1X6N0/oQHfE=
+			</data>
+			<key>requirement</key>
+			<string>identifier "plugin_host-3" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/plugin_host-3.3</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			W2lBe6tKsWmCSPt1wKNkFx1X+9s=
+			</data>
+			<key>requirement</key>
+			<string>identifier "plugin_host-3" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>MacOS/update_installer</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lAumKlrExxWX3HeLEbUtjQ4sVMg=
+			</data>
+			<key>requirement</key>
+			<string>identifier "update_installer" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = Z6D26JE4Y4</string>
+		</dict>
+		<key>Resources/Document.icns</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3I5oZq71xUlo2uV2vLB8Pf8b51CeRCvvQekkudfxPJg=
+			</data>
+		</dict>
+		<key>Resources/Sublime Text.icns</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uGfeFmi3v4jh/H7Ve/K4TG4TEay0fODwNLospapX+6w=
+			</data>
+		</dict>
+		<key>SharedSupport/bin/subl</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			N6DzKfu4wauXNKYdqazLl/R2Klw+OwIXD6P9YkHdgJk=
+			</data>
+		</dict>
+	</dict>
+	<key>rules</key>
+	<dict>
+		<key>^Resources/</key>
+		<true/>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
+		<key>^version.plist$</key>
+		<true/>
+	</dict>
+	<key>rules2</key>
+	<dict>
+		<key>.*\.dSYM($|/)</key>
+		<dict>
+			<key>weight</key>
+			<real>11</real>
+		</dict>
+		<key>^(.*/)?\.DS_Store$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>2000</real>
+		</dict>
+		<key>^(Frameworks|SharedFrameworks|PlugIns|Plug-ins|XPCServices|Helpers|MacOS|Library/(Automator|Spotlight|LoginItems))/</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^.*</key>
+		<true/>
+		<key>^Info\.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^PkgInfo$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^Resources/.*\.lproj/</key>
+		<dict>
+			<key>optional</key>
+			<true/>
+			<key>weight</key>
+			<real>1000</real>
+		</dict>
+		<key>^Resources/.*\.lproj/locversion.plist$</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>1100</real>
+		</dict>
+		<key>^Resources/Base\.lproj/</key>
+		<dict>
+			<key>weight</key>
+			<real>1010</real>
+		</dict>
+		<key>^[^/]+$</key>
+		<dict>
+			<key>nested</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>^embedded\.provisionprofile$</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+		<key>^version\.plist$</key>
+		<dict>
+			<key>weight</key>
+			<real>20</real>
+		</dict>
+	</dict>
+</dict>
+</plist>
