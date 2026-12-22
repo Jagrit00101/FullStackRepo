@@ -26,7 +26,7 @@ $totalPages = max(1, (int) ceil($totalRecords / $perPage));
 $page = min($page, $totalPages);
 $offset = ($page - 1) * $perPage;
 
-$sql = 'SELECT m.CourseID, m.Title, m.Description, m.Image, m.AltText, m.Level, m.LengthWeeks, m.MainImage'
+$sql = 'SELECT m.CourseID, m.Title, m.Description, m.Image, m.AltText, m.Level, m.LengthWeeks'
     . $fromSql . $whereSql
     . ' ORDER BY m.CourseID DESC LIMIT :limit OFFSET :offset';
 
